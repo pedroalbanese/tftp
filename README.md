@@ -3,7 +3,6 @@ TFTP server and client library for Golang
 
 [![GoDoc](https://godoc.org/github.com/pin/tftp?status.svg)](https://godoc.org/github.com/pin/tftp)
 [![GitHub downloads](https://img.shields.io/github/downloads/pedroalbanese/tftp/total.svg?logo=github&logoColor=white)](https://github.com/pedroalbanese/tftp/releases)
-[![Go Report Card](https://goreportcard.com/badge/github.com/pedroalbanese/tftp)](https://goreportcard.com/report/github.com/pedroalbanese/tftp)
 [![GitHub go.mod Go version](https://img.shields.io/github/go-mod/go-version/pedroalbanese/tftp)](https://golang.org)
 [![GitHub release (latest by date)](https://img.shields.io/github/v/release/pedroalbanese/tftp)](https://github.com/pedroalbanese/edgetk/releases)
 
